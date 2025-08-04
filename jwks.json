@@ -1,12 +1,10 @@
 {
   "keys": [
     {
-      "e": "AQAB",
-      "kid": "my-app-key-001",
-      "use": "sig",
-      "alg": "RS384",
       "kty": "RSA",
-      "n": "0WA3N0p_2VrfyccWQwwgyF_YUNN-JbrG4I5bs0300_vENX13l_PMW9kG8Mgl--qnFauBMz2ZVKPY0nWrHoKrdOcX9ksB8LexRKl43TrAZZmr87mpHri82cLdfOQN5Mjp4OmgCuDi7LCfTLWRYERiKdsjR84vJuEU-MKLORLyxQAp_KoDTH-kG3zcOZ0zqt1MQ51aOF5bwdcr4myrfX7qlEFb0YcOi3_bIs_YDp5_OgwfPlrnEqT7dbesX7tWqraVvHdAsGN7Q1twn4qPQCBZzhAMSaUpfARYz-pFW7Ld-7sg143lX0y_WVCsXglH0j2iNziYgzAXsiKtGxoZWN2Km9A_cA7nRm0sDJ6mBZGclXgDPKwVTie34a8T9xlt6ZrnoH3wAq4lGKsseMc-o9UfXottSt9r0N8vzU6juYHK3zy5zfyXjiu2raA-AAftmms3fh64AuBB5TxB6E0GclERlZ59vw3LKiBml5nP9-NNYM_aaNJArQIo7rTCPoUr_HW_"
+      "kid": "my-app-key-001",
+      "n": "tYbOEEnfo3pMwocN61Jl519WiQDGhA9Dum_jUUi9oBtPetB3rWBArtb8e-0bj77_2uT812yuu-KofltsZvN81LuK0K8dWG31m9VCponSJx9L99SJYQ4mn5B42waXVzvJ0-L01IE_pilPBAIFfAJLHlGH7xe3_02hCrKzxiI85FXfCddU472I4cHOUfKFWONenRWvFzq1Qv-rHLHsHnnBaQt1NcZFC8vc_0jPmPRDeiGHhugaa2ji26qmHuYQAQ2GUrM5yu3jwkOaPKCaJeWaHdq_krOndjR2B_bW8H9078U4vax6M8BOE6hjU3bKQ-I6EoS_5OfokyXIzsZ5LspoDw",
+      "e": "AQAB"
     }
   ]
 }
