@@ -2,9 +2,15 @@
   "keys": [
     {
       "kty": "RSA",
+      "alg": "RS384",
       "kid": "my-app-key-001",
       "n": "tYbOEEnfo3pMwocN61Jl519WiQDGhA9Dum_jUUi9oBtPetB3rWBArtb8e-0bj77_2uT812yuu-KofltsZvN81LuK0K8dWG31m9VCponSJx9L99SJYQ4mn5B42waXVzvJ0-L01IE_pilPBAIFfAJLHlGH7xe3_02hCrKzxiI85FXfCddU472I4cHOUfKFWONenRWvFzq1Qv-rHLHsHnnBaQt1NcZFC8vc_0jPmPRDeiGHhugaa2ji26qmHuYQAQ2GUrM5yu3jwkOaPKCaJeWaHdq_krOndjR2B_bW8H9078U4vax6M8BOE6hjU3bKQ-I6EoS_5OfokyXIzsZ5LspoDw",
-      "e": "AQAB"
+      "e": "AQAB",
+      "use": "sig",
+      "key_ops": [
+        "verify"
+      ],
+      "ext": true
     }
   ]
 }
